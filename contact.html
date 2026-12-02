@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Parsan</title>
+<meta name="description" content="Message Parsan on Telegram to start your website project.">
+<!-- FAVICON: replace assets/favicon.png and assets/apple-touch-icon.png to change -->
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="assets/tailwind.config.js"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="font-sans antialiased">
+<div id="site-header"></div>
+<main id="top">
+<!-- ============ CONTACT ============ -->
+<section class="mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-16 md:pt-24 lg:grid-cols-2">
+  <div class="hero-in">
+    <h1 class="display text-[clamp(3rem,10vw,7rem)]">Say hello</h1>
+    <p class="mt-6 max-w-md text-lg leading-relaxed text-mute">The fastest way to reach me is Telegram. Tell me about your website and I will reply as soon as I can.</p>
+    <!-- EDIT: Telegram link = TELEGRAM_URL in assets/site.js -->
+    <div class="mt-9 flex flex-wrap items-center gap-3">
+      <a data-tg-url href="#" target="_blank" rel="noopener" class="plane-btn state inline-flex items-center gap-3 rounded-full bg-pri px-7 py-4 font-semibold text-onpri" style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/telegram.svg)"><span class="ico"></span>Open Telegram</a>
+      <button data-copy class="state rounded-full border border-line px-7 py-4 font-semibold text-pri">Copy username</button>
+    </div>
+    <p class="mt-5 text-mute">Username: <span data-tg-name class="font-semibold text-ink"></span></p>
+  </div>
+
+  <div>
+    <!-- ANIMATED Telegram logo: pulse rings, floating morphing core, orbiting plane -->
+    <div class="tg-stage" style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/telegram.svg)" aria-hidden="true">
+      <span class="tg-ring"></span><span class="tg-ring"></span><span class="tg-ring"></span>
+      <div class="tg-orbit"><i><span class="ico"></span></i></div>
+      <div class="tg-core"><span class="ico"></span></div>
+    </div>
+    <!-- EDIT: chat preview text -->
+    <div class="mx-auto mt-6 flex max-w-sm flex-col gap-3 text-sm" aria-hidden="true">
+      <p class="bubble you b1">Hi Parsan! I need a new website.</p>
+      <p class="bubble me b2">Hello! Tell me about your project.</p>
+      <p class="bubble you b3"><span class="typing"><i></i><i></i><i></i></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="mx-auto max-w-6xl px-5 pb-20">
+  <div class="rounded-[2rem] bg-pric p-8 text-onpric md:p-12">
+    <h2 class="display text-3xl md:text-5xl">Other places to find me</h2>
+    <ul data-socials class="mt-8 flex flex-wrap gap-3"></ul>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="assets/site.js"></script>
+</body>
+</html>
