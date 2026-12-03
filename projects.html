@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light" data-page="projects">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parsan</title>
+<meta name="description" content="Parsan: WordPress, Elementor Pro and Material design.">
+<!-- Applies saved theme + language before first paint, so every page opens in the same mode -->
+<script>try{var h=document.documentElement,l=localStorage.getItem('lang')||'en';h.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');h.lang=l;h.dir=l==='en'?'ltr':'rtl'}catch(e){}</script>
+<!-- FAVICON: replace assets/favicon.png and assets/apple-touch-icon.png -->
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Vazirmatn:wght@400;500;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="assets/tailwind.config.js"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="font-sans antialiased">
+<main id="top">
+<section class="mx-auto max-w-6xl px-5 pb-20 pt-16 md:pt-24">
+  <h1 class="display text-[clamp(3rem,10vw,7rem)]" data-i18n="projects"></h1>
+  <p class="mt-5 max-w-lg text-lg text-mute" data-i18n="pr_sub2"></p>
+  <div data-projects class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"><!-- cards: PROJECTS in assets/site.js --></div>
+</section>
+</main>
+<!-- FOOTER (text in assets/site.js) -->
+<footer id="site-footer" class="border-t border-line/60"></footer>
+<!-- BOTTOM DOCK / HEADER with logo, tabs, language and theme buttons (built in assets/site.js) -->
+<header id="site-header" class="pointer-events-none fixed inset-x-0 bottom-0 z-50 flex justify-center px-3 pb-[max(.75rem,env(safe-area-inset-bottom))]"></header>
+<!-- Motion (animation library) for milestone hover + scroll reveal -->
+<script src="https://cdn.jsdelivr.net/npm/motion@11.18.2/dist/motion.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

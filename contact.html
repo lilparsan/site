@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light" data-page="contact">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parsan</title>
+<meta name="description" content="Parsan: WordPress, Elementor Pro and Material design.">
+<!-- Applies saved theme + language before first paint, so every page opens in the same mode -->
+<script>try{var h=document.documentElement,l=localStorage.getItem('lang')||'en';h.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');h.lang=l;h.dir=l==='en'?'ltr':'rtl'}catch(e){}</script>
+<!-- FAVICON: replace assets/favicon.png and assets/apple-touch-icon.png -->
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Vazirmatn:wght@400;500;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="assets/tailwind.config.js"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="font-sans antialiased">
+<main id="top">
+<!-- ============ CONTACT ============ -->
+<section class="mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-16 md:pt-24 lg:grid-cols-2">
+  <div class="hero-in">
+    <h1 class="display text-[clamp(3rem,10vw,7rem)]" data-i18n="say_hello"></h1>
+    <p class="mt-6 max-w-md text-lg leading-relaxed text-mute" data-i18n="contact_p"></p>
+    <!-- TELEGRAM link/username + PHONE number: edit in assets/site.js -->
+    <div class="mt-9 flex flex-wrap items-center gap-3">
+      <a data-tg-url href="#" target="_blank" rel="noopener" class="plane-btn state inline-flex items-center gap-3 rounded-full bg-pri px-7 py-4 font-semibold text-onpri" style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/telegram.svg)"><span class="ico"></span><span data-i18n="open_tg"></span></a>
+      <button data-copy class="state rounded-full border border-line px-7 py-4 font-semibold text-pri" data-i18n="copy"></button>
+    </div>
+    <p class="mt-5 text-mute"><span data-i18n="user_label"></span> <span data-tg-name dir="ltr" class="font-semibold text-ink"></span></p>
+    <!-- PHONE card -->
+    <div class="glass mt-6 inline-flex flex-wrap items-center gap-4 rounded-3xl p-4">
+      <span class="grid h-12 w-12 place-items-center rounded-2xl bg-pric text-onpric"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+      <div><p class="text-xs font-medium text-mute" data-i18n="phone_label"></p><p data-phone dir="ltr" class="text-lg font-semibold"></p></div>
+      <a data-phone-url href="#" class="state rounded-full bg-pri px-5 py-3 font-semibold text-onpri" data-i18n="call"></a>
+    </div>
+  </div>
+  <div>
+    <!-- ANIMATED Telegram logo -->
+    <div class="tg-stage" style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/telegram.svg)" aria-hidden="true">
+      <span class="tg-ring"></span><span class="tg-ring"></span><span class="tg-ring"></span>
+      <div class="tg-orbit"><i><span class="ico"></span></i></div>
+      <div class="tg-core"><span class="ico"></span></div>
+    </div>
+    <!-- CHAT preview: texts bub1 / bub2 in assets/site.js -->
+    <div class="mx-auto mt-6 flex max-w-sm flex-col gap-3 text-sm" aria-hidden="true">
+      <p class="bubble you b1" data-i18n="bub1"></p>
+      <p class="bubble me b2" data-i18n="bub2"></p>
+      <p class="bubble you b3"><span class="typing"><i></i><i></i><i></i></span></p>
+    </div>
+  </div>
+</section>
+<section class="mx-auto max-w-6xl px-5 pb-20">
+  <div class="rounded-[2rem] bg-pric p-8 text-onpric md:p-12">
+    <h2 class="display text-3xl md:text-5xl" data-i18n="others"></h2>
+    <ul data-socials class="mt-8 flex flex-wrap gap-3"></ul>
+  </div>
+</section>
+</main>
+<!-- FOOTER (text in assets/site.js) -->
+<footer id="site-footer" class="border-t border-line/60"></footer>
+<!-- BOTTOM DOCK / HEADER with logo, tabs, language and theme buttons (built in assets/site.js) -->
+<header id="site-header" class="pointer-events-none fixed inset-x-0 bottom-0 z-50 flex justify-center px-3 pb-[max(.75rem,env(safe-area-inset-bottom))]"></header>
+<!-- Motion (animation library) for milestone hover + scroll reveal -->
+<script src="https://cdn.jsdelivr.net/npm/motion@11.18.2/dist/motion.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

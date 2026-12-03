@@ -1,0 +1,97 @@
+/* Material You tonal roles generated from seed #84ced1.
+   Light surface uses Pantone Color of the Year 2026, Cloud Dancer (#F0EEE9). */
+:root{
+  --seed:#84ced1;
+  --bg:#f0eee9; --surf:#f7f6f2; --surf2:#e4e8e6; --ink:#171d1d; --mute:#4d5959; --line:#c3cccc;
+  --pri:#00696c; --onpri:#ffffff; --pric:#84ced1; --onpric:#002021;
+  --sec:#cde7e8; --onsec:#051f20; --ter:#8a5a2b;
+  --glow1:color-mix(in srgb,var(--seed) 38%,transparent);
+  --glow2:color-mix(in srgb,var(--seed) 16%,transparent);
+}
+:root[data-theme="dark"]{
+  --bg:#0c1313; --surf:#131b1b; --surf2:#1d2727; --ink:#dde5e5; --mute:#a3b1b1; --line:#2f3c3c;
+  --pri:#84ced1; --onpri:#003739; --pric:#004f52; --onpric:#a0f0f3;
+  --sec:#2a3b3c; --onsec:#cde7e8; --ter:#e5b988;
+  --glow1:color-mix(in srgb,var(--seed) 22%,transparent);
+  --glow2:color-mix(in srgb,var(--seed) 8%,transparent);
+}
+html{scroll-behavior:smooth;scroll-padding-top:5rem;color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark}
+body{
+  font-family:Inter,MiSans,system-ui,sans-serif;color:var(--ink);
+  background:
+    radial-gradient(60rem 40rem at 90% -10%,var(--glow1),transparent 70%),
+    radial-gradient(50rem 40rem at -10% 45%,var(--glow2),transparent 70%),
+    linear-gradient(180deg,var(--bg),color-mix(in srgb,var(--seed) 10%,var(--bg)) 100%);
+  background-attachment:fixed;
+}
+:focus-visible{outline:3px solid var(--pri);outline-offset:3px;border-radius:12px}
+.display{font-weight:800;letter-spacing:-.045em;line-height:.92}
+.state{position:relative;overflow:hidden;transition:background .2s}
+.state:hover{filter:brightness(1.06)}
+.shape{position:absolute;transition:transform .6s cubic-bezier(.2,0,0,1)}
+.cluster:hover .s1{transform:rotate(18deg) scale(1.04)}
+.cluster:hover .s2{transform:rotate(-14deg)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero-in>*{animation:rise .8s cubic-bezier(.2,0,0,1) both}
+.hero-in>*:nth-child(2){animation-delay:.08s}.hero-in>*:nth-child(3){animation-delay:.16s}.hero-in>*:nth-child(4){animation-delay:.24s}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(46,204,113,.6)}100%{box-shadow:0 0 0 9px rgba(46,204,113,0)}}
+.dot{width:.5rem;height:.5rem;border-radius:99px;background:#2ecc71;animation:ping 1.6s infinite}
+.ico{width:1.4rem;height:1.4rem;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.thumb{background:linear-gradient(135deg,var(--c1),var(--c2))}
+
+/* ---------- Contact page animations (Telegram) ---------- */
+.tg-stage{position:relative;display:grid;place-items:center;width:min(20rem,78vw);aspect-ratio:1;margin-inline:auto}
+.tg-ring{position:absolute;inset:18%;border-radius:50%;border:2px solid var(--pri);opacity:0;animation:ring 3.6s cubic-bezier(.2,0,0,1) infinite}
+.tg-ring:nth-child(2){animation-delay:1.2s}.tg-ring:nth-child(3){animation-delay:2.4s}
+@keyframes ring{0%{transform:scale(.6);opacity:.55}100%{transform:scale(1.9);opacity:0}}
+.tg-core{position:relative;display:grid;place-items:center;width:46%;aspect-ratio:1;border-radius:34% 66% 58% 42%/46% 40% 60% 54%;background:var(--pri);color:var(--onpri);animation:float 5s ease-in-out infinite,morph 9s ease-in-out infinite}
+.tg-core .ico{width:52%;height:52%}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes morph{50%{border-radius:60% 40% 42% 58%/54% 60% 40% 46%}}
+.tg-orbit{position:absolute;inset:4%;animation:spin 12s linear infinite}
+.tg-orbit i{position:absolute;top:0;left:50%;width:2.6rem;height:2.6rem;margin-left:-1.3rem;display:grid;place-items:center;border-radius:50%;background:var(--surf);color:var(--pri);animation:spin 12s linear infinite reverse}
+.tg-orbit i .ico{width:1.2rem;height:1.2rem}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bubble{max-width:18rem;padding:.8rem 1.1rem;border-radius:1.4rem;animation:pop .6s cubic-bezier(.2,0,0,1) both}
+.bubble.me{background:var(--pri);color:var(--onpri);border-end-end-radius:.4rem;margin-inline-start:auto}
+.bubble.you{background:var(--surf);border-end-start-radius:.4rem}
+.b1{animation-delay:.4s}.b2{animation-delay:1.4s}.b3{animation-delay:2.6s}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.9)}to{opacity:1;transform:none}}
+.typing i{display:inline-block;width:.45rem;height:.45rem;margin:0 .15rem;border-radius:50%;background:var(--mute);animation:blink 1.2s infinite}
+.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes blink{50%{opacity:.25;transform:translateY(-3px)}}
+.plane-btn .ico{transition:transform .5s cubic-bezier(.2,0,0,1)}
+.plane-btn:hover .ico{transform:translate(6px,-6px) rotate(8deg)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- Logo (img tag, theme-aware) ---------- */
+.logo-mark{display:block;width:1.4rem;height:1.4rem;object-fit:contain}
+[data-theme="dark"] .logo-mark{filter:invert(1)}
+
+/* ---------- Fonts: Vazirmatn for Persian + Arabic (weights: 400 body, 500 labels, 600 buttons/chips, 800 headings) ---------- */
+html[lang="fa"] body,html[lang="ar"] body{font-family:Vazirmatn,Inter,system-ui,sans-serif;line-height:1.75}
+[dir="rtl"] .display{letter-spacing:0;line-height:1.25;font-weight:800}
+[dir="rtl"] .tracking-tight{letter-spacing:0}
+[dir="rtl"] .font-semibold{font-weight:600}
+[dir="rtl"] .font-medium{font-weight:500}
+[dir="rtl"] .plane-btn:hover .ico{transform:translate(-6px,-6px) rotate(-8deg)}
+
+/* ---------- Bottom dock + Liquid Glass (CSS/SVG, same technique as liquid-glass libraries) ---------- */
+body{padding-bottom:6.5rem}
+.glass{
+  background:color-mix(in srgb,var(--surf) 45%,transparent);
+  -webkit-backdrop-filter:blur(18px) saturate(1.8);backdrop-filter:blur(18px) saturate(1.8);
+  border:1px solid color-mix(in srgb,#fff 40%,transparent);
+  box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 70%,transparent),inset 0 -1px 0 color-mix(in srgb,#000 8%,transparent),0 12px 32px -10px rgba(0,40,42,.35)}
+:root[data-theme="dark"] .glass{border-color:color-mix(in srgb,#fff 16%,transparent);
+  box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 22%,transparent),0 12px 32px -10px rgba(0,0,0,.6)}
+/* Chromium only: real refraction through an SVG displacement filter. Others keep the blur above. */
+@supports (-webkit-app-region:drag){.glass-lens{backdrop-filter:url(#lg) blur(8px) saturate(1.8)}}
+#langmenu{display:none}#langmenu.open{display:flex}
+.tab{transition:background .2s,transform .2s}.tab:active{transform:scale(.94)}
+[data-theme="dark"] .i-moon{display:none}[data-theme="light"] .i-sun{display:none}
+
+/* Milestone cards (animated with Motion) */
+.ms-card{will-change:transform;box-shadow:0 0 0 1px transparent;transition:box-shadow .3s}
+.ms-card:hover{box-shadow:0 0 0 1.5px var(--pri),0 18px 40px -18px var(--pri)}
